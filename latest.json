@@ -1,16 +1,15 @@
 {
   "schema_version": 1,
-  "version": "0.8.73",
-  "published_date": "2026-11-16",
+  "version": "0.8.74",
+  "published_date": "2026-12-20",
   "author": "Eric",
-  "asset_name": "CruiseWatcher_v0.8.73_portable.zip",
-  "download_url": "https://github.com/ATLED-f/cruisewatcher-pc-releases/releases/download/v0.8.73/CruiseWatcher_v0.8.73_portable.zip",
-  "release_url": "https://github.com/ATLED-f/cruisewatcher-pc-releases/releases/tag/v0.8.73",
-  "size": 42427814,
-  "sha256": "986e39bc326efae65e293e27fbe0a7a1495c1a36b9f38a8495b75b828993bba4",
+  "asset_name": "CruiseWatcher_v0.8.74_portable.zip",
+  "download_url": "https://github.com/ATLED-f/cruisewatcher-pc-releases/releases/download/v0.8.74/CruiseWatcher_v0.8.74_portable.zip",
+  "release_url": "https://github.com/ATLED-f/cruisewatcher-pc-releases/releases/tag/v0.8.74",
+  "size": 42429980,
+  "sha256": "c6701083b3d920afc66415086e03b9167d6b4f13357a500fb95622cf30e6a7c9",
   "notes": [
-    "月曆從星期日開始，已訂房日期用亮黃色標記。",
-    "查詢紀錄保留當次已訂房摘要。",
-    "查房結果保存後，通知處理失敗另行提示。"
+    "整輪查房完成後合併 LINE 空房通知。",
+    "發送失敗保留批次重試，排除已失效的空房通知。"
   ]
 }
